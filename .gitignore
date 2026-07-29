@@ -1,0 +1,22 @@
+# Security (Dono Backend aur Frontend ki .env hide hongi)
+.env
+*.env
+.env.local
+
+# Frontend Output & Dependencies
+node_modules/
+dist/
+dist-ssr/
+
+# Java / Spring Boot Build Outputs
+**/target/
+**/.mvn/
+*.class
+*.jar
+*.war
+
+# Logs & IDEs
+*.log
+.vscode/
+.idea/
+.DS_Store
